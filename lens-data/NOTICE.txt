@@ -1,0 +1,16 @@
+Lens data
+
+lenses.json is made from the lens database of the Lensfun project, by the Lensfun contributors.
+https://github.com/lensfun/lensfun (folder data/db, at the commit named in lenses.json)
+
+License: Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0)
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Changes: the XML files were joined into one JSON file, the distortion and color fringing models were rewritten
+in one common form, shading was kept for the farthest measured distance only, and lenses built into compact
+cameras were left out.
+
+lenses.json is itself under CC BY-SA 3.0. You may copy, share and change it under that license.
+
+The same file, free to download without the app:
+https://github.com/KennethBrandon/timelapse-maestro-samples/tree/main/lens-data
